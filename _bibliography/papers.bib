@@ -1,10 +1,11 @@
-@article{pelleriti2026zeroprogramming,
+@inproceedings{pelleriti2026zero,
   title={Zero: Programming Long-Horizon Mathematical Research Across Agents and Tools},
   author={Nico Pelleriti and Konrad Plato and Max Zimmer and Sebastian Pokutta},
-  journal={arXiv preprint arXiv:2612.25223},
+  booktitle={The Sixth Workshop on Mathematical Reasoning and AI},
   year={2026},
   abstract={We introduce Zero, a new framework for programming long-horizon mathematical research. Zero represents research procedures as executable workflows. A meta-agent constructs and revises these workflows, while a runtime executes them across agents and mathematical tools. Researchers can start from a problem, provide procedural knowledge, or augment an existing research system. Zero lifts an existing system's workflow into its executable representation, where the different stages can be modified, reassigned to different resources, or extended with new capabilities. Across four studies, Zero (i) proves optimality of a previously open discrete-packing instance and finds novel constructions for more than 15 related variants; (ii) improves the state of the art for the five-color almost-coloring problem of the plane, lowering the removed fraction from the previous state-of-the-art value of 3.74\% to below 3.5\%, with the construction validated by exact-arithmetic geometric checks; (iii) resolves two open questions in Lagrangian relaxation; and (iv) extends existing research harnesses with formal verification and open-solver backends. Together, these results suggest a shift from programming individual mathematical agents to programming the mathematical research process itself.},
-  abbr={Preprint},
+  url={https://openreview.net/forum?id=yhKgvPCc2w},
+  abbr={Workshop @ NeurIPS},
   bibtex_show={true},
   pdf={https://arxiv.org/abs/2612.25223},
   code={https://github.com/ZIB-IOL/zero},
@@ -46,21 +47,6 @@
   tags={federated-learning, optimization}
 }
 
-@inproceedings{pelleriti2026zero,
-  title={Zero: A Meta-Agent for Mathematical Research},
-  author={Nico Pelleriti and Konrad Mundinger and Max Zimmer and Sebastian Pokutta},
-  booktitle={The Sixth Workshop on Mathematical Reasoning and AI},
-  year={2026},
-  abstract={A mathematician using AI tools must decide which systems to use, how to combine them, and how to verify their results. Published benchmarks offer limited guidance for an open research problem, while testing every alternative is often far too expensive. We call the problem of finding and adapting a suitable resource configuration the capability estimation problem (CEP). We introduce Zero, a meta-agent that uses published research and evidence from its own attempts to select resources. Zero constructs workflows for agents and tools and revises them during execution, allowing researchers to inspect and interactively steer the work. Using Zero, we resolve open questions on Lagrangian relaxation through counterexample construction and Lean formalization, adapt prover choices during a formalization campaign, and extend a machine-learning theory harness with formal verification.},
-  url={https://openreview.net/forum?id=yhKgvPCc2w},
-  pdf={https://openreview.net/forum?id=yhKgvPCc2w},
-  abbr={Workshop @ NeurIPS},
-  bibtex_show={true},
-  preview={zero.png},
-  selected={true},
-  tags={ai4math, agentic-ai}
-}
-
 @article{wagner2026kvsurgeon,
   title={The {KV-Surgeon}: Compensation-Aware Offline {KV-Cache} Compaction},
   author={Wagner, Moritz and Roux, Christophe and Zimmer, Max and Pokutta, Sebastian},
@@ -91,16 +77,17 @@
   tags={optimization}
 }
 
-@article{zhou2026alphadiana,
+@inproceedings{zhou2026reasoning,
   title={AlphaDiana: A Measurement System for Agents in Verifiable Reasoning Tasks},
   author={Zhanke Zhou and Zongze Li and Weikai Huang and Xuan Li and Chentao Cao and Xiao Feng and Xiangyu Lu and Jinbo Hu and Yi Xie and Nico Pelleriti and Shiyang Liu and Menghan Lu and Max Zimmer and Brando Miranda and Jiangchao Yao and Bo Liu and Sanmi Koyejo and Sebastian Pokutta and Bo Han},
-  journal={arXiv preprint arXiv:2610.20675},
+  booktitle={3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents},
   year={2026},
   abstract={Agents pair reasoning models with harnesses that organize model calls, execute tools, load skill instructions, and retain history in memory. Understanding agent performance requires linking execution conditions to outcomes, behavior, and resource use. We introduce AlphaDiana, a measurement system with modular interfaces for datasets, agents, environments, and scorers. It preserves harness-native control loops while controlling file reuse and memory retention separately. AlphaDiana supports macro analyses of complete agents and micro interventions on agent components such as tools, skills, and memory under matched conditions. We study three open-source models and three open-source harnesses on five answer-based benchmarks, with two models also tested on two interactive benchmarks. We find that harnesses do not consistently improve the accuracy of reasoning: gains on questions unsolved by the model alone can be outweighed by losses on questions it answers correctly without tools. This inconsistency extends to component interventions: neither skill guidance nor retained history reliably improves accuracy. Behavior and output-token use must be assessed with correctness: low token entropy can accompany wrong answers, and less output per execution can mean more output tokens per correct answer when accuracy falls. AlphaDiana links answer correctness and execution status to traces and resource records for comparing agents and diagnosing failures under shared task and resource policies.},
   pdf={https://arxiv.org/abs/2610.20675},
   code={https://github.com/tmlr-group/AlphaDiana},
   website={https://alphadiana.org/},
-  abbr={Preprint},
+  url={https://openreview.net/forum?id=4vARlk9o95},
+  abbr={Workshop @ ICML},
   bibtex_show={true},
   preview={alphadiana_preprint.png},
   selected={true},
@@ -181,20 +168,6 @@
   selected={true},
   tags={ai4math},
   url = {https://icms-conference.org/2026/papers/index.html},
-}
-
-@inproceedings{zhou2026reasoning,
-  title={Reasoning Is More Than the Model: Harness-Aware Evaluation of Agents on Verifiable Reasoning Tasks},
-  author={Zhanke Zhou and Zongze Li and Weikai Huang and Xuan Li and Chentao Cao and Xiao Feng and Xiangyu Lu and Jinbo Hu and Menghan Lu and Yi Xie and Nico Pelleriti and Shiyang Liu and Max Zimmer and Brando Miranda and Jiangchao Yao and Bo Liu and Sanmi Koyejo and Sebastian Pokutta and Bo Han},
-  booktitle={3rd AI for Math Workshop: Toward Self-Evolving Scientific Agents},
-  year={2026},
-  abstract={Open agents are no longer just models: they are model-harness systems whose behavior depends on tool access, control loops, execution feedback, memory, etc. Yet existing evaluations either test models without a harness or fix a single harness to compare models within a domain, obscuring how harness design shapes reasoning capability. To fill this gap, we introduce AlphaDiana, a unified system for harness-aware evaluation of open agents on verifiable reasoning tasks. AlphaDiana standardizes models, harnesses, benchmarks, execution environments, scorers, budgets, and trajectory logging, enabling controlled comparisons across both models and harnesses. We use AlphaDiana to evaluate open agents across mathematical, scientific, coding, terminal, and multimodal reasoning tasks, combining macro-level comparisons of direct inference and agentic execution with micro-level ablations of core harness capabilities. Trajectory-level analysis attributes successes and failures to reasoning, tool use, execution, state, budget, recovery, and verification, revealing that harnesses can both enable iterative problem-solving and introduce systematic errors. AlphaDiana moves agent evaluation beyond asking whether a system succeeds toward explaining why a model-harness system succeeds or fails.},
-  url={https://openreview.net/forum?id=4vARlk9o95},
-  abbr={Workshop @ ICML},
-  bibtex_show={true},
-  preview={alphadiana.png},
-  selected={true},
-  tags={agentic-ai}
 }
 
 @inproceedings{zimmer2026agentic,
